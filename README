@@ -1,0 +1,37 @@
+# 🍽️ Next Level Food
+
+**Next Level Food** is a full-stack web application built using **Next.js (Pages Router)** that allows users to explore and manage food-related content with a clean UI and scalable backend architecture.
+
+---
+
+## 🚀 Project Overview
+
+This project demonstrates modern full-stack development using **Next.js**, combining dynamic routing, reusable layouts, server-side API routes, and database integration.  
+It also supports **secure image uploads using AWS S3**, making it suitable for real-world applications.
+
+---
+
+## ✨ Features
+
+- Reusable **Layouts** for consistent UI across pages
+- **Dynamic Routing** using `[slug].js` and `[id].js`
+- Scoped and maintainable styling with **CSS Modules**
+- Server-side logic using **Next.js API Routes**
+- CRUD operations with **SQLite database**
+- Secure image upload and storage using **AWS S3 Buckets**
+
+---
+
+## 🧑‍💻 Tech Stack
+
+- **Frontend:** Next.js, React.js  
+- **Styling:** CSS Modules  
+- **Backend:** Next.js API Routes  
+- **Database:** SQLite  
+- **Cloud Storage:** AWS S3  
+- **Runtime:** Node.js  
+
+---
+
+## 🗂️ Project Structure
+
